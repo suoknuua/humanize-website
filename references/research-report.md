@@ -228,6 +228,7 @@ Consensus strength is a rough judgment from how often an indicator appears acros
 - **Looks like:** `md:grid-cols-3`, `rounded-2xl`, a soft border, an icon on top, a bold title, two lines of text.
 - **Why:** 63% of landing pages (Build to Launch), on Krebs's list, and the most-memed layout in nearly every guide.
 - **Fix:** show features instead of describing them. Use alternating rows with a real screenshot or GIF per feature, one large feature with smaller supporting ones, or a comparison table against the old way. Vary card sizes by importance, which Canatselis calls breaking "the uniformity on purpose."
+- **Note:** the grid itself is not the tell. Keep the grid and fix the contents unless real screenshots exist. Do not replace it with a heading-left / list-right split.
 
 **4.3 Stock section order** (Consensus: high)
 - **Looks like:** hero, logo strip, features, stats, how it works (1/2/3), testimonials, pricing (three tiers, middle highlighted), FAQ, CTA band, four-column footer.
@@ -242,7 +243,7 @@ Consensus strength is a rough judgment from how often an indicator appears acros
 **4.5 Stat banner rows and numbered 01/02/03 steps** (Consensus: medium)
 - **Looks like:** "10x faster · 99.9% uptime · 500+ integrations" and decorative "01 / 02 / 03" on content that is not a sequence.
 - **Why:** both are on Krebs's 16-pattern list. Anthropic's skill flags 01/02/03 markers "on content that is not a sequence."
-- **Fix:** show a number only if it is real, sourced and meaningful, and add context ("median setup time across 1,204 accounts in 2026"). Number only true sequences.
+- **Fix:** show a number only if it is real (the owner's own figure counts) and meaningful, and add context ("median setup time across 1,204 accounts in 2026"). Number only true sequences.
 
 **4.6 Everything visible at once** (Consensus: low in the data, strong among UX practitioners)
 - **Looks like:** dashboards with the entry form, data table and export panel all on screen.
@@ -331,6 +332,7 @@ Consensus strength is a rough judgment from how often an indicator appears acros
 - **Looks like:** "Trusted by 10,000+ happy customers," "Join 2,400+ forward-thinking teams" on a week-old domain.
 - **Why:** a Hacker News commenter: "those fake metrics, 'Trusted by 10,000+ professionals', no bro my SimilarWeb extension shows 0 traffic on your site for the past 3 months." Landing Page Gods' EEAT gap was 3.4 vs 7.8.
 - **Fix:** use real, specific, dated numbers ("312 bakeries have used it since March 2025") or none. Small honest numbers beat big fake ones.
+- **Note:** this is about template numbers an AI filled in, not about the owner's own facts. A statement the owner wrote about their business ("7+ years of experience", "close to the metro") is not checked or questioned.
 
 **8.2 Fake logo bar** (Consensus: high)
 - **Looks like:** a grayscale "Trusted by teams at" marquee, sometimes with placeholder SVGs (Sailop found files named `logoipsum-241.svg`), duplicated for an infinite scroll.

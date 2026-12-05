@@ -4,7 +4,7 @@ A [Claude Code](https://claude.com/claude-code) skill that audits or builds webs
 
 It covers copy (em dashes, buzzwords, "it's not just X, it's Y"), typography (Inter by default), color (AI purple, gradients), layout (centered hero, three icon cards), icons, imagery, motion, fake social proof and code-level tells. Each item has a concrete fix.
 
-The core idea: one default is fine, but a stack of unchosen defaults is slop. Every element should trace back to a brand-specific decision or real evidence.
+The core idea: one default is fine, but a stack of unchosen defaults is slop. Every element should trace back to a brand-specific decision or real evidence, and every fix should move the page toward the business's own character (its signage, menu, product, place) rather than just away from a list. Checklist items are tagged by site type (SaaS, local business, portfolio, editorial), so a cafe is not judged like a B2B product page.
 
 ## Install
 
@@ -26,7 +26,7 @@ To update later: `git -C ~/.claude/skills/humanize-website pull`
 
 ## Usage
 
-- **Audit:** "Audit this landing page with humanize-website" → Claude scores each checklist item and lists every hit with its fix.
+- **Audit:** "Audit this landing page with humanize-website" → Claude first identifies the site type, the decisions you already made (reference images, brand assets) and where the page's character should come from. It then reports findings ranked by severity with proposed fixes. It applies only zero-risk fixes (em dashes, placeholders, filler words, eyebrow labels) on its own and waits for you to pick the rest.
 - **Build:** "Build a landing page for X, use humanize-website" → Claude asks for (or writes) a short brand brief first, then builds against the checklist.
 
 ## What's inside
