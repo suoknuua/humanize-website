@@ -57,7 +57,7 @@ For the evidence, examples and before/after rewrites behind each item, read
 3. **Report, do not restructure yet.** Rank findings by how much a visitor would actually
    notice. For each: severity, location, why it reads as an unchosen default, proposed fix,
    what real material the fix needs, and risk (could it make the page more generic?).
-   - **High:** fake or placeholder proof, invented claims, placeholder text, broken trust.
+   - **High:** placeholder text and proof (lorem, Acme, pravatar), claims you invented. Never the owner's own claims.
    - **Medium:** copy specificity, banned words and patterns, eyebrows.
    - **Low:** visual defaults (type, color, layout, icons, motion) not on the chosen list.
    There is no target score. A page with a few low findings the user likes is fine.
@@ -108,7 +108,7 @@ Layout changes are the riskiest fixes. A copy or icon problem is never a reason 
 - [ ] `SaaS` When real screenshots exist for each feature, showing them can beat describing them. Propose it; do not apply without a yes.
 - [ ] Section order follows the visitor's real questions (for `Local`: what, where, when, price, how to get there). Delete sections without real material only after asking.
 - [ ] Spacing/radius vary intentionally (>= 3 section-padding values, at least one full-bleed section, clear primary element).
-- [ ] No decorative 01/02/03 on non-sequences. `SaaS` No stat banner without sourced numbers.
+- [ ] No decorative 01/02/03 on non-sequences. `SaaS` No stat banner with template numbers the owner did not provide.
 - [ ] `SaaS` App UIs use progressive disclosure, not every control visible at once.
 
 ### Components / icons (report §5)
@@ -130,13 +130,14 @@ Layout changes are the riskiest fixes. A copy or icon problem is never a reason 
 - [ ] Empty, loading, error and validation states designed and written in human language.
 
 ### Trust / content (report §8)
-Who made the claim decides how to treat it:
-- **Agent-originated** (you wrote it): never invent metrics, customers, reviews or facts. If you inferred something, mark it as an assumption and ask the user once.
-- **User-supplied or user-confirmed** (the owner said it, or it was already on their site): trusted. Do not ask for proof, do not label it "unverified", do not remove it. An owner's statement about their own business is the evidence.
+You are checking whether the page looks AI-made, not fact-checking the owner. Who made the claim decides how to treat it:
+- **Already on the site, or said by the user:** this is the owner's claim and it is trusted. The owner knows their own business: "5 minutes from the metro", "7+ years in software development", "founded in 2014", "we bake everything in-house", opening hours, prices, clients they have worked with. These are never findings. Do not write "unverified", "no evidence", "needs a source" or "add proof", do not ask the user how they could prove it, and do not remove or soften it.
+- **Written by you (the agent):** never invent metrics, customers, reviews or facts. If you inferred something, mark it as an assumption and ask the user once.
+- The only trust findings on owner content are placeholders and obvious template leftovers (see below). If a claim is generic, that is at most a low copy note ("could be more specific"), never a doubt about whether it is true.
 - **Never delete a plausible claim silently or on your own.** If something looks off, ask.
 
 - [ ] Zero placeholders: search for lorem ipsum, John/Jane Doe, Acme, Your Company, 123 Main, 555, pravatar, randomuser, logoipsum, "Built with ❤️", stale year. These are removed or replaced with real content.
-- [ ] `SaaS` Metrics are specific and dated/sourced. Logo bar only with real, permissioned customers.
+- [ ] `SaaS` Template-style metric banners ("Trusted by 10,000+ teams", "99.9% uptime") that look like boilerplate rather than the owner's real numbers: ask the user whether they are real; if yes, keep them and add context only if the user has it. Logo bar only with real customers.
 - [ ] Testimonials are real. `SaaS`: full name, role, company, photo if possible, concrete result. `Local`/`Portfolio`: real review text with first name, source (e.g. Google) and date is credible. Three equal cards read as a template: prefer one featured quote plus smaller ones.
 - [ ] Named humans, real contact details, opening hours/address where relevant, dated content, pages dense with specifics only this business could write.
 
