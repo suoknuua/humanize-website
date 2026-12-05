@@ -228,6 +228,7 @@ Consensus strength is a rough judgment from how often an indicator appears acros
 - **Looks like:** `md:grid-cols-3`, `rounded-2xl`, a soft border, an icon on top, a bold title, two lines of text.
 - **Why:** 63% of landing pages (Build to Launch), on Krebs's list, and the most-memed layout in nearly every guide.
 - **Fix:** show features instead of describing them. Use alternating rows with a real screenshot or GIF per feature, one large feature with smaller supporting ones, or a comparison table against the old way. Vary card sizes by importance, which Canatselis calls breaking "the uniformity on purpose."
+- **Note:** the grid itself is not the tell. Keep the grid and fix the contents unless real screenshots exist. Do not replace it with a heading-left / list-right split.
 
 **4.3 Stock section order** (Consensus: high)
 - **Looks like:** hero, logo strip, features, stats, how it works (1/2/3), testimonials, pricing (three tiers, middle highlighted), FAQ, CTA band, four-column footer.

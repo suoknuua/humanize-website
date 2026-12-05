@@ -1,6 +1,6 @@
 ---
 name: humanize-website
-description: Audit or build a website so it does not read as AI-generated "slop". Use when reviewing or building landing pages, site copy, or frontend code, or when asked to make a site look or read more human (em dashes, buzzwords, eyebrow labels, Inter, purple gradients, centered hero, icon-card grids, fake social proof).
+description: Audit or build a website so it does not read as AI-generated "slop". Use when reviewing or building landing pages, site copy, or frontend code, or when asked to make a site look or read more human (em dashes, buzzwords, eyebrow labels, Inter, purple gradients, centered hero, identical stock-icon cards, fake social proof).
 ---
 
 # Humanize website
@@ -100,8 +100,12 @@ For the evidence, examples and before/after rewrites behind each item, read
 - [ ] Tokens named by function (primary-action, warning, ink), not gradient-start/gradient-end. Few accents, used sparingly.
 
 ### Layout (report §4): every item here is subject to the replacement test
+Layout changes are the riskiest fixes. A copy or icon problem is never a reason to change the layout. Do not swap one template for another.
+
 - [ ] Hero is not the centered stack (pill badge + H1 with colored word + gray subhead + two buttons). Prefer a real visual (product, place, work) and one primary CTA.
-- [ ] `SaaS` No row of 3-4 identical icon-topped cards when screenshots exist to show the features instead. `Local`/`Portfolio`: a simple row of offerings is normal; make the labels specific and swap icons for real photos only if the photos exist.
+- [ ] **Grids are fine.** A row or grid of 3-4 items is a normal, readable layout; do not restructure it. Fix the contents instead: specific titles, real details, no identical stock icon on every card (use real photos or screenshots if they exist), and card sizes that differ only when the content really differs in importance.
+- [ ] Never turn a grid into a split with the heading alone in one column and a list in the other. It strands the heading, wastes space, and is its own template.
+- [ ] `SaaS` When real screenshots exist for each feature, showing them can beat describing them. Propose it; do not apply without a yes.
 - [ ] Section order follows the visitor's real questions (for `Local`: what, where, when, price, how to get there). Delete sections without real material only after asking.
 - [ ] Spacing/radius vary intentionally (>= 3 section-padding values, at least one full-bleed section, clear primary element).
 - [ ] No decorative 01/02/03 on non-sequences. `SaaS` No stat banner without sourced numbers.
